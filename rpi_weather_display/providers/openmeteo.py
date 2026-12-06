@@ -22,9 +22,13 @@ class openmeteo(object):
         51: ("09", "Light Drizzle"),
         53: ("09", "Drizzle"),
         55: ("09", "Heavy Drizzle"),
+        56: ("09", "Light Freezing Drizzle"),
+        57: ("09", "Freezing Drizzle"),
         61: ("09", "Light Rain"),
         63: ("10", "Rain"),
         65: ("10", "Heavy Rain"),
+        66: ("10", "Light Freezing Rain"),
+        67: ("10", "Heavy Freezing Rain"),
         71: ("13", "Light Snow"),
         73: ("13", "Snow"),
         75: ("13", "Heavy Snow"),
@@ -36,6 +40,7 @@ class openmeteo(object):
         86: ("13", "Heavy Snow Showers"),
         95: ("11", "Thunderstorm"),
         96: ("11", "Thunderstorm with Hail"),
+        97: ("11", "Heavy Thunderstorm"),
         99: ("11", "Thunderstorm with Heavy Hail"),
     }
 
@@ -73,6 +78,8 @@ class openmeteo(object):
         """
         Converts Open-Meteo WMO weather code to icon name and description
         """
+        if code not in self.WEATHER_CODES:
+            logger.warning(f"Unknown Open-Meteo weather code: {code}")
         icon_code, description = self.WEATHER_CODES.get(code, ("00", "Unknown"))
         suffix = "n" if is_night else "d"
         return f"{icon_code}{suffix}", description
