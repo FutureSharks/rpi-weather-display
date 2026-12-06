@@ -1,0 +1,19 @@
+rpi_weather_display/providers/openmeteo.py
+  s_6eb5aa6f3ccba9::t_454d91e9b5a3db 25-26,30-31,43,81-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "2bcdfd21d5635df6e16523ed5cba4b30f9eb2d5a",
+  "prompts": {},
+  "sessions": {
+    "s_6eb5aa6f3ccba9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "87bf1d04-794b-4660-b621-1c0594c8ea8d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Max Williams <futuresharks@gmail.com>"
+    }
+  }
+}
